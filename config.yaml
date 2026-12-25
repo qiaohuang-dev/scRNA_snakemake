@@ -1,0 +1,18 @@
+raw_data_dir: "raw_data"
+out_dir: "results"
+rds_dir: "results/rds"
+plot_dir: "results/plots"
+
+min_cells: 3
+min_features: 200
+nfeatures: 2000
+pc_num: 20
+mt_cutoff: 10
+nFeature_min: 200
+nFeature_max: 5000
+resolution: 0.5
+doublet_rate: 0.05
+enrich_cluster: 0
+
+organism: "hsa"
+orgdb: "org.Hs.eg.db"

@@ -1,0 +1,14 @@
+name: scrna
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.1
+  - r-yaml
+  - r-matrix=1.4_1
+  - r-ggplot2
+  - r-cowplot
+  - r-remotes
+  - r-biocmanager
+  - bioconductor-annotationdbi
+  - snakemake-minimal>=7,<8

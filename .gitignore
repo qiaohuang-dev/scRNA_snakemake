@@ -1,0 +1,17 @@
+# data and results
+raw_data/
+results/*
+!results/session_info.txt
+*.rds
+*.RData
+
+# snakemake
+.snakemake/
+logs/
+
+# conda
+.conda/
+
+# R
+.Rhistory
+.Rproj.user/
