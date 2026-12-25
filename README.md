@@ -46,6 +46,7 @@ scRNA_snakemake/
 ├── raw_data/          # 运行前放入 10x 矩阵，不入库
 ├── results/           # 运行产物，不入库（session_info.txt 除外）
 ├── README.md
+├── LICENSE
 └── .gitignore
 ```
 
@@ -94,4 +95,4 @@ scRNA_snakemake/
 
 ## License
 
-尚未指定开源许可证，发布前请补充 LICENSE 文件（如 MIT 或 GPL-3.0）。
+MIT — 见 [LICENSE](LICENSE)。
